@@ -1,0 +1,5 @@
+Zone_ID,X_Start,X_End,Y_Start,Y_End,Max_Capacity,Type
+Zone 1,0,50,0,100,100,High Speed Conveyor
+Zone 2,51,100,0,100,80,Standard Buffer
+Zone 3,0,50,101,200,60,Bulk Area
+Zone 4,51,100,101,200,50,Value Added Services
